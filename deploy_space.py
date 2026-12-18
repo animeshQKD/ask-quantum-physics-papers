@@ -165,7 +165,7 @@ def model_ids(env: dict) -> list[str]:
 
 
 def space_host(repo: str) -> str:
-    """The Space's own web address: 'Animesh1986/my_app' -> 'animesh1986-my-app.hf.space'."""
+    """The Space's own web address: 'AnimeshQKD/my_app' -> 'animeshqkd-my-app.hf.space'."""
     return re.sub(r"[^a-z0-9-]", "-", repo.lower().replace("/", "-")) + ".hf.space"
 
 

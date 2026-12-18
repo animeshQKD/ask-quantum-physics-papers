@@ -15,7 +15,7 @@ The reader, the search and the checker are not tied to it: papers of other field
 too, but the background knowledge will not help there.
 
 > **Status: first public version (16 November 2026)**, live as a Hugging Face Space:
-> https://huggingface.co/spaces/animesh1986/ask-quantum-physics-papers. Papers are read
+> https://huggingface.co/spaces/animeshQKD/ask-quantum-physics-papers. Papers are read
 > into citable passages and searched; the agent answers with citations and the checker verifies them.
 > `eval_answers.py` measures the answers on 44 test questions, with 81 arXiv papers in the library. In
 > the run of 16 November 2026 as on the Space (search in the expected paper, with the background
@@ -377,7 +377,7 @@ under its CC BY licence, for a typeset journal layout (`tests/fixtures/`). No mo
 **Dr. Animesh Sinha Roy**, physicist (quantum optics and quantum information), building LLM agents.
 
 - GitHub: [animeshQKD](https://github.com/animeshQKD)
-- Hugging Face: [animesh1986](https://huggingface.co/animesh1986)
+- Hugging Face: [animeshQKD](https://huggingface.co/animeshQKD)
 
 ## License
 
